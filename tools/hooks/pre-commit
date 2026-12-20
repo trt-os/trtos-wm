@@ -1,0 +1,2 @@
+#!/bin/sh
+exec python3 -B tools/check_docs.py ${SKIP_DOC_SYNC:+--reviewed}
