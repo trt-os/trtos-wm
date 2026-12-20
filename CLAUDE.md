@@ -1,5 +1,5 @@
 # trtos-wm
-Window manager, panel and application menu. Part of trtos (a Unix-like OS inside Chromium), see https://github.com/trt-os/trtos for the overview and the list of repos.
+Window manager, panel and application menu. Part of trtos (a Unix-like OS inside Chromium), see https://github.com/trt-os/trtos-pages for the overview and the list of repos.
 The project is entirely AI-written and AI-maintained. Code need only be clear to an AI session; don't overcomplicate it.
 
 ## Docs must never go stale
